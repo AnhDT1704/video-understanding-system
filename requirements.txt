@@ -1,0 +1,11 @@
+streamlit
+google-generativeai
+moviepy
+opencv-python
+numpy
+pillow
+decorator
+imageio
+imageio-ffmpeg
+proglog
+python-dotenv
